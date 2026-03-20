@@ -1,0 +1,19 @@
+# Delphi
+__history/
+__recovery/
+Win32/
+Win64/
+*.dcu
+*.exe
+*.res
+*.identcache
+*.dproj.local
+*.~*~
+
+# C compiled
+*.out
+*.o
+*.dSYM/
+
+# OS
+.DS_Store
