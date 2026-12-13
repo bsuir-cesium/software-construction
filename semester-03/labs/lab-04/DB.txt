@@ -1,0 +1,3 @@
+StudentA 9
+StudentB 5
+StudentC 10
